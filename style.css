@@ -1,0 +1,246 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fcf7ee;
+    font-family: "Quicksand", sans-serif;
+}
+.hero-section {
+    height: 50vh;
+    width: 100%;
+}
+.hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background: linear-gradient(rgba(0, 0, 0, 0.5),
+    rgba(0, 0, 0, 0.5)),
+    url(https://i.postimg.cc/5NM8t7CD/hero-image.jpg)
+    center/cover no-repeat;
+    height: 100%;
+}
+.hero h1 {
+    color: #ffffff;
+    margin-bottom: 1rem;
+    font-family: "Meow Script", cursive;
+    font-size: clamp(14px, 4rem, 6rem)
+}
+input {
+    width: clamp(200px, 30vw, 40vw);
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 5px 0 0 5px;
+}
+input::placeholder {
+    font-style: italic;
+}
+.search-btn {
+    padding: 10px 20px;
+    border: none;
+    background-color: #8b4513;
+    color:#ffffff;
+    cursor: pointer;
+    font-weight: 600;
+    transition: ease 0.2s;
+    border-radius: 0 5px 5px 0;
+}
+.search-btn:hover {
+    background-color: #6f3710;
+}
+.recipes {
+    padding:  30px 20px;
+    border: 0.5px solid lightgray;
+    /* background-color: #f5f5f5; */
+}
+.category-filters {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    
+}
+.category-filters .btn-1,.btn-2,.btn-3 {
+    border: 1px solid #bdb5b580;
+    transition: ease 0.3s;
+    cursor: pointer;
+    font-size: 20px;
+    margin-bottom: 20px;
+    padding: 5px 15px;
+    border-radius: 5px;
+    transition: ease 0.3s;
+}
+.category-filters .btn-1:hover,.btn-2:hover,.btn-3:hover {
+    background-color: #e63946;
+    color: #ffffff;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 
+    minmax(min(350px, 100%), 1fr));
+    margin: 0 auto;
+    gap: 1.5rem;
+}
+.grid .card {
+    border-radius: 10px;
+    border: 1px solid lightgray;
+    padding-bottom: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: #ffffff;
+    transition: ease 0.3s;
+}
+.grid .card:hover {
+    cursor: pointer;
+    box-shadow: -2px 6px 10px rgba(204, 204, 204, 0.705);
+    transform: scale(1.03);
+}
+.card img {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    transition: ease-out 2s;
+}
+.card img:hover {
+    transform: scale(1.06);
+}
+.card-info {
+    padding: 10px;
+}
+.card-info h2 {
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+    color: #333333;
+}
+.text-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.duration {
+    color: rgb(104, 103, 103);
+}
+.easy, .medium, .hard {
+    color: #ffffff;
+    padding: 5px 20px;
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 4px;
+}
+.easy {
+    background-color: #7a99ae;
+}
+.medium {
+    background-color: #f4a261;
+}
+.hard {
+    background-color: #e63946;
+}
+.recipe-details {
+    padding: 30px 20px;
+}
+.recipe-details h2 {
+    text-align: center;
+    font-style: italic;
+    font-weight: 300;
+    color:rgb(104, 103, 103);
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+}
+.card-details {
+    display: flex;
+    height: 500px;
+}
+.card-details img {
+    flex: 1;
+    object-fit: cover;
+    height: 100%;
+}
+.card-details .info {
+    flex: 1;
+    padding: 20px;
+    border: 1px solid lightgrey;
+    background-color: #ffffff;
+}
+.info .info-title {
+    border-bottom: 1px solid rgba(211, 211, 211, 0.507);
+    padding-bottom: 10px;
+}
+.info-title h3 {
+    font-size: 1.5rem;
+    color: #333333;
+}
+.info .info-txt {
+    border-bottom: 1px solid rgba(211, 211, 211, 0.507);
+    padding-top: 15px;
+}
+.info-txt p {
+    margin-bottom: 20px;
+}
+.info .bold-txt {
+    font-weight: bold;
+    color: #333333;
+    margin-right: 20px;
+}
+.ingredients {
+    padding-top: 20px;
+}
+.ingredients ul {
+    padding-left: 20px;
+    padding-top: 20px;
+}
+.instruction {
+    padding: 20px;
+    border: 1px solid rgba(211, 211, 211, 0.507);
+}
+.instruction .title span {
+    font-weight: bold;
+    font-size: 1.3rem;
+    color: #333333;
+}
+.instruction .title {
+    border-bottom: 1px solid rgba(211, 211, 211, 0.507);
+    padding-bottom: 10px;
+    margin-bottom: 20px;;
+}
+.instruction p {
+    line-height: 30px;
+}
+.nutrition-table {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+table {
+    width: 600px;
+    border-collapse: collapse;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+th {
+    background-color: #8b4513;
+    color: white;
+}
+td {
+    background-color: #ffffff;
+}
+th,td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    font-weight: 600;
+}
+@media (max-width: 780px) {
+    .hero-section {
+        height: 70vh;
+    }
+    .hero {
+        padding: 20px;
+    }
+    .card-details {
+        flex-direction: column;
+        height: auto;
+    }
+}
